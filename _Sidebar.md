@@ -41,6 +41,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Submitting a Pull Request](Submitting-a-Trilinos-Pull-Request)<BR/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Pull Request Workflow](Pull-Request-Workflow)<BR/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Reproducing PR Errors](Reproducing-Pull-Request-Testing-Errors)<BR/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Reproducing PR Errors (the easy way)](Reproducing-PR-Testing-Errors-%28the-easy-way%29)<BR/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Trilinos Status Table Archive](Trilinos-Status-Table-Archive)<BR/>
 &nbsp;&nbsp;&nbsp;&nbsp;[Pre-push (Checkin) Testing](Policies-%7C-Safe-Checkin-Testing)<BR/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Remote pull/test/push](Local-development-with-remote-pull,-test,-and-push)<BR/>
