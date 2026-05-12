@@ -23,15 +23,11 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[git](Tools--%7C-Git)<BR/>
 &nbsp;&nbsp;&nbsp;&nbsp;[GitHub Notifications](GitHub-Notifications)<BR/>
 &nbsp;&nbsp;&nbsp;&nbsp;[Clang-format](Clang%E2%80%90format)<BR/>
-&nbsp;&nbsp;&nbsp;&nbsp;[Explicit-Template-Instantiation](Explicit-Template-Instantiation)<BR/>
+&nbsp;&nbsp;&nbsp;&nbsp;[Explicit Template Instantiation](Explicit-Template-Instantiation)<BR/>
 [Version Control](VC-(VERSION-CONTROL))<BR/>
 &nbsp;&nbsp;&nbsp;&nbsp;[Initial git setup](VC-%7C-Initial-Git-Setup)<BR/>
 &nbsp;&nbsp;&nbsp;&nbsp;['feature'/'develop'/'master'](VC-%7C-'develop'-'master'-workflow) ([cheatsheet](VC-|-'develop'-'master'-workfow-cheat-sheet))<BR/>
 &nbsp;&nbsp;&nbsp;&nbsp;[Simple centralized workflow](VC-%7C-Simple-Centralized-Workflow)<BR/>
-[Building](Building)<BR/>
-&nbsp;&nbsp;&nbsp;&nbsp;[SEMS Dev Env](SEMS-Dev-Env)<BR/>
-&nbsp;&nbsp;&nbsp;&nbsp;[Mac OS X](Building-on-Mac-OS-X)<BR/>
-&nbsp;&nbsp;&nbsp;&nbsp;[ATDM Platforms](ATDM-Trilinos-Builds)<BR/>
 [Containers](Containers)<BR/>
 &nbsp;&nbsp;&nbsp;&nbsp;[Development Tips](Development-Within-Containers)<BR/>
 &nbsp;&nbsp;&nbsp;&nbsp;[Automated Workflows](Automated-Workflows)<BR/>
